@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d19">
+  <meta name="description" content="Join Horizon SMP, a Minecraft Java survival server. Claim land, trade with other players, and find your place in the wild.">
+  <title>Horizon SMP — Minecraft Java Survival</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/horizon-landscape.webp" as="image">
+  <link rel="stylesheet" href="site.css?v=11">
+  <script src="site.js?v=8" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="./"><img src="assets/icon.png" alt="" width="36" height="36"> Horizon SMP</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#join">Home</a>
+        <a href="#world">Discover</a>
+        <a href="#guide">Player guide</a>
+        <a href="#shop">Store</a>
+      </nav>
+      <a class="nav-play" href="#join">Play Horizon <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="join" aria-labelledby="welcome">
+      <div class="wrap hero-inner">
+        <div class="hero-center">
+          <h1 id="welcome"><img class="crest" src="assets/horizon-crest.svg" width="620" height="382" alt="Horizon SMP"></h1>
+          <p class="intro">Survival is better with friends.</p>
+        </div>
+        <div class="hero-info">
+          <span class="pixel-sun" aria-hidden="true">✦</span>
+          <p class="label">Your next adventure</p>
+          <p class="edition">Java survival</p>
+          <p class="version">Minecraft 26.2</p>
+          <span class="beta-tag">Public beta</span>
+        </div>
+        <div class="hero-join">
+          <p class="label">Come on in</p>
+          <div class="address">
+            <code id="server-address">play.horizon-smp.us</code>
+            <button type="button" id="copy-address">Copy server address <span aria-hidden="true">⧉</span></button>
+          </div>
+          <p class="hint" id="copy-status" role="status">Java Edition → Multiplayer <br>→ Direct Connection</p>
+        </div>
+        <a class="explore" href="#world">Welcome to Horizon <span aria-hidden="true">⌄</span></a>
+      </div>
+    </section>
+
+    <section class="world" id="world" aria-labelledby="world-title">
+      <div class="wrap">
+        <div class="world-heading">
+          <p class="label section-label">Make yourself at home</p>
+          <h2 id="world-title">A new world. <br><em>Your kind of survival.</em></h2>
+          <p>Find your favorite spot, start a build, and see where it takes you. <br>There’s room for your next great idea on Horizon.</p>
+        </div>
+        <article class="feature-row">
+          <figure class="spawn">
+            <img src="assets/spawn-courtyard-render.webp" width="1800" height="1200" loading="lazy" alt="Render of the Spawn courtyard based on saved server world data">
+            <figcaption><span class="figure-dot" aria-hidden="true"></span>Spawn <span>Render based on saved server data</span></figcaption>
+          </figure>
+          <div class="feature-copy">
+            <p class="label section-label">A little town. A big adventure.</p>
+            <h3>Spawn</h3>
+            <p>A market run, a visit to the crates, a trip into the wild. Everything at spawn is just a short walk away.</p>
+            <p>Take the Wild Gate to find a fresh spot, or use <code>/wild</code> when you’re ready to explore. <code>/spawn</code> brings you home.</p>
+            <a class="text-link" href="#guide">Your first day on Horizon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="feature-row feature-reverse">
+          <div class="feature-art claim-art"><img src="assets/horizon-claim.svg" width="640" height="440" loading="lazy" alt="Illustration of a cozy cherry-roof house inside a golden land claim"></div>
+          <div class="feature-copy">
+            <p class="label section-label">From a starter house to a whole town</p>
+            <h3>A place <br>that’s yours.</h3>
+            <p>Protect your home with a land claim, then invite your friends to build alongside you. Your claim blocks grow as you spend time in the wild.</p>
+            <p>Mark two corners with a golden shovel. Use <code>/trust</code> to share your space and <code>/claimslist</code> to check your blocks.</p>
+            <a class="text-link" href="#guide">Learn to claim your land <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="feature-row">
+          <div class="feature-art crate-art"><img src="assets/horizon-crate.svg" width="640" height="440" loading="lazy" alt="Illustration of an open Horizon treasure crate with a physical golden key"></div>
+          <div class="feature-copy">
+            <p class="label section-label">Make a little extra</p>
+            <h3>Trade your finds. <br>Bring your keys.</h3>
+            <p>Turn spare resources into survival money at <code>/shop</code>, or browse player listings in the Auction House with <code>/ah</code>.</p>
+            <p>Got a physical crate key? Keep it in your inventory and visit the crates at spawn. Use <code>/crate</code> to get started.</p>
+            <a class="text-link" href="#commands">Keep the commands handy <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band wrap" id="guide" aria-labelledby="guide-title">
+      <div class="section-lead">
+        <p class="label section-label">New around here?</p>
+        <h2 id="guide-title">Your first night</h2>
+        <p class="section-note">From spawn to a base of your own.</p>
+      </div>
+      <div>
+        <ol class="first-night">
+          <li><strong>Get your tools.</strong> Bring a golden shovel and a stick. Use <code>/kit horizon-guide</code> for a copy of the claim book.</li>
+          <li><strong>Head into the wild.</strong> Run <code>/wild</code> or take the Wild Gate from spawn. Use <code>/spawn</code> to return.</li>
+          <li><strong>Claim before you build.</strong> Right-click two opposite ground corners with your golden shovel. Right-click the ground with a stick to inspect the claim.</li>
+        </ol>
+        <details class="disclosure command-guide" id="commands">
+          <summary>Tips and commands</summary>
+          <dl class="commands">
+            <div><dt><code>/claimslist</code></dt><dd>Check how many claim blocks you have. Need the book again? Use <code>/kit horizon-guide</code>.</dd></div>
+            <div><dt><code>/trust &lt;player&gt;</code></dt><dd>Stand inside your claim to give a friend build access there.</dd></div>
+            <div><dt><code>/tpa &lt;player&gt;</code></dt><dd>Ask to teleport to a friend. They can use <code>/tpaccept</code>.</dd></div>
+            <div><dt><code>/shop</code> &amp; <code>/ah</code></dt><dd>The server shop has set prices. The Auction House shows player listings, so compare prices before buying.</dd></div>
+            <div><dt><code>/crate</code></dt><dd>Bring your physical key to the crates at spawn.</dd></div>
+            <div><dt><code>/afk</code></dt><dd>Mark yourself away. You earn 15 claim blocks every 30 seconds in the wild, active or AFK.</dd></div>
+            <div><dt><code>/leaderboard</code></dt><dd>See the top players for kills and time played. Press Tab for your own stats.</dd></div>
+            <div><dt><code>/tips</code></dt><dd>Get a tip in chat. Use <code>/tips off</code> to turn off automatic tips.</dd></div>
+          </dl>
+        </details>
+      </div>
+    </section>
+
+    <section class="store wrap" id="shop" aria-labelledby="shop-title">
+      <div class="section-lead">
+        <p class="label section-label">A little more Horizon</p>
+        <h2 id="shop-title">Wear your Horizon colors.</h2>
+        <p class="store-status" id="store-status"><span class="marker" aria-hidden="true"></span> Checkout coming soon</p>
+        <nav class="store-nav" aria-label="Store categories">
+          <a href="#ranks">Ranks</a>
+          <a href="#credits">Cosmetic credits</a>
+          <a href="#store-faq">FAQ</a>
+        </nav>
+      </div>
+      <div class="catalog">
+        <div class="catalog-top">
+          <h3 id="ranks">Supporter ranks</h3>
+          <p>Four ranks, four looks. Each has its own badge in chat and the player list. All four include <code>/hat</code> at spawn.</p>
+        </div>
+        <ul class="ranks">
+          <li><span class="rank-emblem" aria-hidden="true">✧</span><span class="rank nebula">[Nebula]</span><span>Soft pink and lilac</span></li>
+          <li><span class="rank-emblem" aria-hidden="true">⟐</span><span class="rank rift">[RiftWalker]</span><span>Violet void badge</span></li>
+          <li><span class="rank-emblem" aria-hidden="true">ϟ</span><span class="rank nova">⚡ [NovaPulse]</span><span>Cyan and gold</span></li>
+          <li><span class="rank-emblem" aria-hidden="true">✦</span><span class="rank event">✦ [EventHorizon]</span><span>Silver stars and a bold name</span></li>
+        </ul>
+        <div class="currency">
+          <div>
+            <h3 id="credits">Cosmetic credits</h3>
+            <p>Planned currency for cosmetic extras on Horizon. Earn survival money in game for the shop and auction house.</p>
+          </div>
+          <span class="label">In development</span>
+        </div>
+        <div class="faq" id="store-faq" aria-labelledby="faq-title">
+          <h3 id="faq-title">Store FAQ</h3>
+          <details class="disclosure">
+            <summary>Can I buy anything yet?</summary>
+            <p>Checkout is being set up. You can browse the ranks now. Prices and purchase options will appear here when the store opens.</p>
+          </details>
+          <details class="disclosure">
+            <summary>Which Minecraft name should I use at checkout?</summary>
+            <p>When checkout opens, use the exact Java Edition username of the player who should receive the rank.</p>
+          </details>
+          <details class="disclosure">
+            <summary>How do I earn money for the Auction House?</summary>
+            <p>Earn survival money by playing and trading. Check <code>/shop</code> for sell prices and use <code>/ah</code> for trades with other players.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="./"><img src="assets/icon.png" alt="" width="28" height="28"> Horizon SMP</a>
+    <small>Not an official Minecraft server. Not approved by or associated with Mojang or Microsoft.</small>
+    <a class="text-link" href="#join">Play Horizon <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

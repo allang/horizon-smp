@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 382" role="img" aria-labelledby="title">
+  <title id="title">Horizon SMP</title>
+  <defs>
+    <linearGradient id="sunset" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ff4a98"/>
+      <stop offset="1" stop-color="#fa2c76"/>
+    </linearGradient>
+    <linearGradient id="coral" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ff936e"/>
+      <stop offset="1" stop-color="#ff515e"/>
+    </linearGradient>
+    <linearGradient id="letters" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff8e3"/>
+      <stop offset="1" stop-color="#ffe0a6"/>
+    </linearGradient>
+    <path id="sun" d="M135 190a175 175 0 0 1 350 0Z"/>
+    <clipPath id="sun-edge"><use href="#sun"/></clipPath>
+    <path id="wall" d="M42 105l54-18 78 15v32l43 7v22l43 8v19H42Z"/>
+    <path id="roof" d="m42 105 54-18 78 15-49 17Z"/>
+    <path id="steps" d="M42 105l83 14v31l48 8v23l44 8v1h43v-19l-43-8v-22l-43-7v-32l-49 17Z"/>
+    <path id="plaque" d="M198 302h224l25 23v25l-25 23H198l-25-23v-25Z"/>
+    <g id="horizon" fill-rule="evenodd">
+      <path d="M14 207h25v31h24v-31h25v76H63v-26H39v26H14Z"/>
+      <path d="M108 207h48l14 14v48l-14 14h-48l-14-14v-48Zm11 20v36h26v-36Z"/>
+      <path d="M176 207h58l16 15v22l-12 12 14 27h-28l-12-25h-11v25h-25Zm25 19v14h24v-14Z"/>
+      <path d="M260 207h26v76h-26Z"/>
+      <path d="M295 207h73v20l-37 36h37v20h-75v-19l38-37h-36Z"/>
+      <path d="M388 207h49l14 14v48l-14 14h-49l-14-14v-48Zm11 20v36h27v-36Z"/>
+      <path d="M459 207h25l26 37v-37h25v76h-25l-26-36v36h-25Z"/>
+    </g>
+    <g id="smp" fill-rule="evenodd">
+      <path d="M221 316h40v12h-32v4h23l9 8v12l-10 9h-41v-12h33v-5h-24l-9-8v-11Z"/>
+      <path d="M275 316h15l17 17 17-17h15v45h-17v-24l-15 15-15-15v24h-17Z"/>
+      <path d="M352 316h42l11 9v16l-11 10h-24v10h-18Zm18 12v11h17v-11Z"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#sun" fill="url(#sunset)" stroke="#261120" stroke-width="12"/>
+    <g clip-path="url(#sun-edge)">
+      <circle cx="310" cy="215" r="121" fill="url(#coral)"/>
+      <path d="M119 150h382m-382 17h382m-382 16h382" stroke="#f92d76" stroke-opacity=".22" stroke-width="3"/>
+    </g>
+    <g fill="#f93e88" stroke="#261120" stroke-width="10">
+      <use href="#wall"/>
+      <use href="#wall" transform="translate(620) scale(-1 1)"/>
+    </g>
+    <g fill="url(#coral)">
+      <use href="#roof"/>
+      <use href="#roof" transform="translate(620) scale(-1 1)"/>
+      <use href="#steps"/>
+      <use href="#steps" transform="translate(620) scale(-1 1)"/>
+    </g>
+    <path d="M42 105l83 14v31l48 8v23l44 8m361-84-83 14v31l-48 8v23l-44 8" fill="none" stroke="#47152e" stroke-width="4"/>
+    <g transform="translate(2 -13) scale(1.12 1.06)">
+      <use href="#horizon" transform="translate(0 9)" fill="#4c1733" stroke="#261120" stroke-width="12"/>
+      <use href="#horizon" fill="url(#letters)" stroke="#261120" stroke-width="9" paint-order="stroke"/>
+    </g>
+    <use href="#plaque" transform="translate(0 4)" fill="#561b38" stroke="#261120" stroke-width="10"/>
+    <use href="#plaque" fill="url(#coral)" stroke="#261120" stroke-width="8"/>
+    <use href="#smp" fill="#451328" transform="translate(0 3)"/>
+    <use href="#smp" fill="#fff1cf"/>
+  </g>
+</svg>
