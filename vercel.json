@@ -1,4 +1,8 @@
 {
   "framework": null,
-  "outputDirectory": "dist"
+  "buildCommand": "node store/build.mjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/discord", "destination": "https://discord.gg/qcdNJ2tWx", "permanent": false }
+  ]
 }

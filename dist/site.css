@@ -34,7 +34,7 @@ code { font: .88rem/1.5 var(--mono); color: #f9bfce; }
 .nav-play:hover { color: #281724; background: #ffb4cb; }
 .nav-play span { margin-left: .2rem; }
 .hero { position: relative; isolation: isolate; overflow: hidden; background: #271b32; }
-.hero::before { content: ""; position: absolute; z-index: -2; inset: -5px; background: url("assets/spawn-world-render.webp") center 55% / cover no-repeat; filter: brightness(.65) saturate(.85); }
+.hero::before { content: ""; position: absolute; z-index: -2; inset: -5px; background: url("assets/horizon-landscape.webp") center 55% / cover no-repeat; filter: brightness(.65) saturate(.85); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #1a102337 0%, #20172520 30%, #1c17214d 70%, var(--night) 100%); }
 .hero-inner { position: relative; display: grid; grid-template-columns: 1fr minmax(380px, 1.8fr) 1fr; align-items: center; gap: 1rem; min-height: max(720px, 100svh); padding-top: 115px; padding-bottom: 120px; }
 .hero-center { grid-column: 2; grid-row: 1; text-align: center; }
@@ -192,4 +192,12 @@ dt code { font-size: .78rem; color: var(--pink); }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+.hero-discord { display: inline-block; font-weight: 750; font-size: .9rem; color: #ffe3f0; text-underline-offset: .25em; }
+.hint { min-height: auto; margin-bottom: .6rem; }
+.store-preview { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; }
+@media (max-width: 580px) {
+  .store-preview { align-items: flex-start; flex-direction: column; }
+  .site-nav { gap: .4rem 1rem; }
 }
