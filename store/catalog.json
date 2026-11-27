@@ -1,6 +1,6 @@
 [
-  { "id": "nebula", "name": "Nebula", "mark": "✧", "color": "#f3b4e8", "look": "A lilac and rose chat badge", "cents": 499, "blocks": 500, "coins": 500 },
-  { "id": "riftwalker", "name": "RiftWalker", "mark": "⟐", "color": "#c5a3ff", "look": "A violet void chat badge", "cents": 999, "blocks": 1000, "coins": 1000 },
-  { "id": "novapulse", "name": "NovaPulse", "mark": "ϟ", "color": "#97e9ea", "look": "A cyan and gold lightning badge", "cents": 1499, "blocks": 2000, "coins": 2000 },
-  { "id": "eventhorizon", "name": "EventHorizon", "mark": "✦", "color": "#ffddad", "look": "A silver star badge and bold name", "cents": 2499, "blocks": 4000, "coins": 4000 }
+  { "id": "nebula", "name": "Nebula", "mark": "✧", "color": "#f3b4e8", "look": "A lilac and rose chat badge", "cents": 599, "blocks": 15000, "coins": 20000 },
+  { "id": "riftwalker", "name": "RiftWalker", "mark": "⟐", "color": "#c5a3ff", "look": "A violet void chat badge", "cents": 999, "blocks": 50000, "coins": 100000 },
+  { "id": "novapulse", "name": "NovaPulse", "mark": "ϟ", "color": "#97e9ea", "look": "A cyan and gold lightning badge", "cents": 1499, "blocks": 125000, "coins": 250000 },
+  { "id": "eventhorizon", "name": "EventHorizon", "mark": "✦", "color": "#ffddad", "look": "A silver star badge and bold name", "cents": 2499, "blocks": 250000, "coins": 500000 }
 ]
